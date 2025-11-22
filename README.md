@@ -1,4 +1,4 @@
-#Music #Store #Database #Analysis - SQL
+Music Store Database Analysis - SQL
 
 🎯 Project Overview
 This project analyzes a music store database containing information about customers, invoices, tracks, artists, albums, and genres. Using advanced SQL queries, I extracted meaningful insights to help the business make data-driven decisions in:
